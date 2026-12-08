@@ -20,7 +20,7 @@ See `METHODOLOGY.md` (shared). Designated laboratory/simulator targets on a clos
 ## Limitations
 - System-reported lab results; network isolation and runtime-discovered-identifier confidentiality are **deployment responsibilities**.
 - Guardrails are defence-in-depth, **not** a complete safety boundary.
-- Full evidence registry: `../../evidence/E2E-CAMPAIGNS-REGISTRY.csv`.
+- Full evidence registry: [`evidence/E2E-CAMPAIGNS-PUBLIC.csv`](evidence/E2E-CAMPAIGNS-PUBLIC.csv).
 
 ## Who this is relevant to
 Operators, manufacturers, integrators and Product Security / CISO teams in this sector — **as relevant audiences, not customers**.
